@@ -8,7 +8,7 @@ import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 export default function Herosectiontailwind() {
   return (
     <div className="relative isolate overflow-hidden min-h-[600px] md:h-[800px] w-full border-b border-[#cccccc2d]">
-    <div className="absolute inset-0 -z-10 bg-[url(/herobackground.png)] bg-cover bg-[30%] md:bg-[50%_58%] blur-[1.5px]" />
+    <div className="absolute inset-0 -z-10 bg-[url(/herobackground.png)] bg-cover bg-[30%] md:bg-[50%_58%] blur-[0px]" />
             <section className="flex flex-col items-start px-6 py-12 md:px-[80px] md:py-[90px] gap-4 md:gap-5">
                 <p className="text-2xl md:text-3xl font-medium text-[#7a94dd]">Hi, I'm</p>
                 <h1 className="text-5xl md:text-6xl font-bold text-[#ffffff]">Bruno Dias</h1>
