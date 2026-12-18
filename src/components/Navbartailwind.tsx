@@ -5,20 +5,38 @@ import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { ArrowDownToLine } from 'lucide-react';
 
+const links = [
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
+  { href: "/skills", label: "Skills" },
+  { href: "/projects", label: "Projects" },
+  { href: "/experience", label: "Experience" },
+  { href: "/contact", label: "Contact" },
+];
+
 export default function Navbartailwind() {
     const pathname = usePathname();
 
   return (
-    <nav className="">
-        <Image src={logo2} className=""alt="Logo"></Image>
-        <div className="">
-            <Link href="/" className={pathname === "/" ? "active" : undefined}>Home</Link>
-            <Link href="/about" className={pathname === "/about" ? "active" : undefined}>About</Link>
-            <Link href="/skills" className={pathname === "/skills" ? "active" : undefined}>Skills</Link>
-            <Link href="/projects" className={pathname === "/projects" ? "active" : undefined}>Projects</Link>
-            <Link href="/experience" className={pathname === "/experience" ? "active" : undefined}>Experience</Link>
-            <Link href="/contact" className={pathname === "/contact" ? "active" : undefined}>Contact</Link>
-            <button className=""
+    <nav className="flex flex-row justify-between items-center py-2 px-6 bg-white/1 border-b border-white/20">
+        <Image src={logo2} className="w-13 h-13" alt="Logo"></Image>
+        <div className="flex flex-row gap-8 items-center text-lg font-medium font-mono text-white">
+            {links.map(({href, label}) => { 
+                const isActive = pathname === href;
+                return (
+                <Link
+                    key={href}
+                    href={href}
+                    className={`relative flex items-center after:absolute after:left-0 after:-bottom-px after:h-0.5 after:bg-white after:transition-all after:duration-200 hover:after:w-full ${
+                isActive ? "after:w-full" : "after:w-0"
+              }`}
+              >
+                    {label}
+                </Link>
+            );
+            })}
+        </div>
+        <button className="flex flex-row items-center text-lg font-sans font-thin px-5 py-1.5 bg-[#0e0e0e94] text-white rounded-lg border border-white/50 hover:bg-[#181818b4] transition-colors duration-150 cursor-pointer"
             onClick={() => {
                 const link = document.createElement("a");
                 link.href = "/CVGBrunoDias.pdf";
@@ -27,7 +45,6 @@ export default function Navbartailwind() {
             }}
             >Resume <ArrowDownToLine size={16} style={{ marginLeft: "8px", color: "lightblue" }} />
             </button>
-        </div>
     </nav>
     );
 }

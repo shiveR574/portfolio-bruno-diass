@@ -1,10 +1,10 @@
 import "./page.scss";
-import Navbar from "@/src/components/Navbar";
+import Navbartailwind from "@/src/components/Navbartailwind";
 
 export default function Projects(){
     return (
         <>
-            <Navbar/>
+            <Navbartailwind/>
             <div className="projects-container">
                 <h1 className="projects-title">Projects Page</h1>
             </div>

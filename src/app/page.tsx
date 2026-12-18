@@ -17,7 +17,7 @@ import "./page.scss";
 export default function Home() {
   return (
     <>
-      <Navbar />
+      {/* <Navbar /> */}
       <Navbartailwind />
       {/* <Herosection /> */}
       <Herosectiontailwind />
