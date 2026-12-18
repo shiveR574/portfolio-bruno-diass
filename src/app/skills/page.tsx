@@ -14,11 +14,11 @@ export default function Skills() {
     <>
       <Navbartailwind />
 
-      <section className="flex min-h-screen items-center justify-end px-40 bg-linear-to-b from-gray-900 to-green-500 font-[Segoe_UI]">
+      <section className="flex min-h-screen items-center justify-end px-10 bg-linear-to-b from-gray-900 to-green-500 font-[Segoe_UI]">
         <div className="w-full max-w-2xl rounded-md bg-white px-6 py-8 shadow-lg shadow-black">
           {skills.map(({ name, level }) => (
             <div key={name} className="my-10">
-              <div className="mb-2 text-lg font-normal text-black">
+              <div className="mb-2 text-lg font-normal text-green-950">
                 <span>{name}</span>
               </div>
 
