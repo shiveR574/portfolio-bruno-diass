@@ -1,6 +1,7 @@
 import Navbartailwind from "@/src/components/Navbartailwind";
 import "./page.scss";
 import Image from "next/image";
+import Footertailwind from "@/src/components/Footertailwind";
 
 const skills = [
   { name: "TailwindCSS", level: 65 },
@@ -14,39 +15,35 @@ export default function Skills() {
     <>
       <Navbartailwind />
       {/*min-h-screen takes the whole page height*/}
-      <div className="flex flex-col items-center w-full h-[650px] bg-linear-to-b from-gray-900 via-blue-300 via-70% to-green-500 border-b border-white/20">
-        <div className="flex text-3xl mt-10 font-normal font-[Segoe_UI]">
+      <div className="flex flex-col items-center w-full min-h-screen bg-linear-to-b from-gray-950 via-purple-900 to-indigo-500 border-b border-white/20">
+        <div className="flex text-5xl mt-18 font-medium font-mono">
           Framework and Libraries
         </div>
-          <div className="flex w-full flex-row items-center justify-between mt-15 px-20">
-            <section className="grid grid-cols-2 w-[50%]">
-              
-                <Image
-                  src="/tailwind.png"
-                  alt="TailwindCSS"
-                  width={200}
-                  height={200}
-                />
-                  <Image
-                  src="/typescript.png"
-                  alt="Typescript"
-                  width={200}
-                  height={200}
-                />
-                  <Image
-                  src="/react.png"
-                  alt="React"
-                  width={200}
-                  height={200}
-                />
-                  <Image
-                  src="/nextjs.jpg"
-                  alt="Next.js"
-                  width={200}
-                  height={200}
-                />
+          <div className="flex w-full flex-row items-center h-[700px]">
+            <section className="flex flex-1 items-center justify-center">
+              <div className="grid grid-cols-2 gap-3 max-w-md cursor-pointer">
+                {[
+                  { src: "/react.png", alt: "React" },
+                  { src: "/tailwind.png", alt: "TailwindCSS" },
+                  { src: "/typescript.png", alt: "TypeScript" },
+                  { src: "/nextjs.jpg", alt: "Next.js" },
+                ].map(({ src, alt }) => (
+                  <div
+                    key={alt}
+                    className="aspect-square flex items-center px-4 py-4 justify-center rounded-xl border border-white/30 bg-white/10 backdrop-blur-md shadow-lg shadow-black/30 transition-transform duration-200 hover:scale-105"
+                  >
+                    <Image
+                      src={src}
+                      alt={alt}
+                      width={200}
+                      height={200}
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
+                ))}
+              </div>
             </section>
-            <section className="flex flex-1 items-center justify-end font-[Segoe_UI]"> 
+            <section className="flex flex-1 items-center justify-center font-[Segoe_UI] ml-20"> 
               <div className="w-full max-w-2xl rounded-md bg-white px-10 py-15 space-y-8 shadow-lg shadow-black">
                 {skills.map(({ name, level }) => (
                   <div key={name}>
@@ -58,7 +55,7 @@ export default function Skills() {
                     <div className="relative h-[15px] w-full rounded-md bg-gray-200">
                       {/* fill */}
                       <div
-                        className="relative h-full rounded-md bg-green-500"
+                        className="relative h-full rounded-md bg-green-300"
                         style={{ width: `${level}%` }}
                       >
                         {/* bubble */}
@@ -75,6 +72,7 @@ export default function Skills() {
             </section>
           </div>
     </div>
+    <Footertailwind />
   </>
   );
 }
