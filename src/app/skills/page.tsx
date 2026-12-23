@@ -17,7 +17,7 @@ export default function Skills() {
       {/*min-h-screen takes the whole page height*/}
       <div className="flex flex-col items-center w-full min-h-screen bg-linear-to-b from-gray-950 via-purple-900 to-indigo-500 border-b border-white/20">
         <div className="flex text-5xl mt-18 font-medium font-mono">
-          Framework and Libraries
+          Frameworks and Libraries
         </div>
           <div className="flex w-full flex-row items-center h-[700px]">
             <section className="flex flex-1 items-center justify-center">
@@ -55,7 +55,7 @@ export default function Skills() {
                     <div className="relative h-[15px] w-full rounded-md bg-gray-200">
                       {/* fill */}
                       <div
-                        className="relative h-full rounded-md bg-green-300"
+                        className="relative h-full rounded-md bg-green-400"
                         style={{ width: `${level}%` }}
                       >
                         {/* bubble */}
@@ -71,6 +71,12 @@ export default function Skills() {
               </div>
             </section>
           </div>
+          <div className="flex text-5xl font-medium font-mono">
+          Personal Skills
+          </div>
+          <section className="w-full flex flex-col items-center">
+            
+          </section>
     </div>
     <Footertailwind />
   </>
