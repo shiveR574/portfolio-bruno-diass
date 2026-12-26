@@ -6,7 +6,7 @@ export default function Skillsectiontailwindresponsive() {
         "flex flex-col items-center justify-center text-center text-base sm:text-lg md:text-[22px] gap-2 sm:gap-[10px] px-6 sm:px-8 md:px-[50px] py-4 sm:py-[20px] box-border rounded-2xl bg-[rgba(126,125,125,0.144)] hover:bg-[rgba(88,88,88,0.151)] hover:cursor-pointer w-full sm:w-auto";
 
     return (
-        <section className="flex flex-col w-full min-h-[290px] h-auto border-b border-[#cccccc2d]">
+        <section className="flex flex-col w-full min-h-[290px] h-auto bg-black/35 border-b border-[#cccccc2d]">
             <h2 className="w-full text-2xl sm:text-3xl md:text-[40px] text-[#f7f7f7] font-bold px-[5%] py-6 sm:py-[30px]">
                 Skills
             </h2>

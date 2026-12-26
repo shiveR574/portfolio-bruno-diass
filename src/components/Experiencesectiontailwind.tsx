@@ -1,7 +1,6 @@
 import { FaGraduationCap, FaCode, FaBullseye } from "react-icons/fa";
-import styles from "./Experiencesection.module.scss";
 
-export default function Experiencesection (){
+export default function Experiencesectiontailwind (){
     const milestones = [
   {
     icon: <FaGraduationCap />,
@@ -26,7 +25,7 @@ export default function Experiencesection (){
   },
 ];
     return (
-        <section className="flex flex-col w-full min-h-[290px] h-auto border-b border-[#cccccc2d]">
+        <section className="flex flex-col w-full min-h-[290px] h-auto border-b border-[#cccccc2d] bg-black/35">
             <h1 className="w-full text-2xl sm:text-3xl md:text-[40px] text-[#f7f7f7] font-bold px-[5%] py-6 sm:py-[30px]">
                 Experience
             </h1>
@@ -38,7 +37,7 @@ export default function Experiencesection (){
             </p>
             <div className="flex flex-col gap-6 px-[5%] py-8">
                 {milestones.map((item, index) => (
-                <div key={index} className="flex items-center gap-4 bg-[#e8e5e505] rounded-lg p-5">
+                <div key={index} className="flex items-center gap-4 bg-[#e8e5e505]/90 rounded-lg p-5">
                     <div className="flex items-center justify-center w-10 h-10 rounded-full bg-[#2a2a2a] text-[#7a94dd] text-lg shrink-0">
                         {item.icon}
                     </div>

@@ -9,7 +9,7 @@ import Skillsection from "../components/Skillsection";
 import Skillsectiontailwindresponsive from "../components/Skilltailwindresponsive";
 import Projectsection from "../components/Projectsection";
 import Projectsectiontailwind from "../components/Projectsectiontailwind";
-import Experiencesection from "../components/Experiencesection";
+import Experiencesectiontailwind from "../components/Experiencesectiontailwind";
 import Footer from "../components/Footer";
 import Footertailwind from "../components/Footertailwind";
 import "./page.scss";
@@ -27,7 +27,7 @@ export default function Home() {
       <Skillsectiontailwindresponsive/>
       {/* <Projectsection /> */}
       <Projectsectiontailwind />
-      <Experiencesection/>
+      <Experiencesectiontailwind/>
       <Footertailwind/>
       {/* <Footer /> */}
     </>

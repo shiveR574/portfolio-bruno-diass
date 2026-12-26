@@ -11,7 +11,7 @@ import { FaPuzzlePiece } from "react-icons/fa6";
 
 export default function Aboutsectiontailwind() {
     return (
-        <section className="w-full flex flex-col md:flex-row items-center min-h-[200px] md:min-h-[450px] h-auto bg-[#05050511] border-b border-[#cccccc2d] px-[5%] py-[20px]">
+        <section className="w-full flex flex-col md:flex-row items-center min-h-[200px] md:min-h-[450px] h-auto bg-black/35 border-b border-[#cccccc2d] px-[5%] py-[20px]">
             <Image src={ranimage} className="w-30 h-40 md:w-100 md:h-90 object-contain" alt="Logo"></Image>
             <div className="flex flex-col ml-0 mt-[20px] md:ml-[180px] md:mt-0 justify-center md:justify-start items-center md:items-start">
                 <h2 className="text-sm md:text-4xl font-bold text-[#f7f7f7] mt-[10px]">About Me</h2>

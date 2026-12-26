@@ -7,7 +7,7 @@ import { SquareArrowOutUpRight } from 'lucide-react';
 
 export default function Projectsection () {
     return (
-        <div className="w-full flex flex-col min-h-[290px] h-auto border-b border-[#cccccc2d]">
+        <div className="w-full flex flex-col min-h-[290px] h-auto bg-black/35 border-b border-[#cccccc2d]">
             <div className="w-full flex flex-row justify-between items-center px-[5%] py-6 sm:py-[30px]">
                 <h2 className="text-2xl sm:text-3xl md:text-[40px] text-[#f7f7f7] font-bold">
                     Projects
@@ -16,7 +16,7 @@ export default function Projectsection () {
                     View All Projects <ArrowRight className="w-4 h-4 md:w-6 h-6 text-[#7a94dd]"/>
                 </Link>
             </div>
-            <div className="w-full flex flex-row px-[5%] py-[10px] mb-3">
+            <div className="w-full flex flex-row px-[5%] py-[10px] mb-6">
                 <div className="md:w-[400px] w-full h-[435px] rounded-lg bg-[#e8e5e505]">
                     <div className="w-full overflow-hidden">
                         <Image src={project1} alt="IMDB" className="w-full h-[185px] rounded-t-lg object-cover object-top"></Image>

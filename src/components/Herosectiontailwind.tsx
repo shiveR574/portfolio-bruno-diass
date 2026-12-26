@@ -17,8 +17,8 @@ export default function Herosectiontailwind() {
                     I am a dedicated React developer with a strong passion for creating dynamic and user-friendly web applications. 
                 </p>
             </section>
-            <div className="flex flex-col sm:w-auto items-center md:flex md:flex-row w-full md:px-[85px] gap-4 md:gap-10">
-                <Link href="/projects" className="flex flex-row items-center justify-center text-lg md:text-2xl font-bold bg-[#7a94dd] rounded-md px-9.5 py-4 md:px-[40px] md:py-[20px] gap-2 hover:bg-[#7a94ddb9] hover:cursor-pointer">View My Work <ArrowRight className="w-7 h-7" /></Link>
+            <div className="flex flex-col sm:w-auto items-center md:flex md:flex-row w-full md:px-[90px] gap-4 md:gap-10">
+                <Link href="/projects" className="flex flex-row items-center justify-center text-lg md:text-2xl font-bold bg-[#7a94dd] rounded-md px-9.5 py-4 md:px-[35px] md:py-[18px] gap-2 hover:bg-[#7a94ddb9] hover:cursor-pointer">View My Work <ArrowRight className="w-7 h-7" /></Link>
                 <Link href="/contact" className="flex flex-row items-center justify-center text-lg md:text-2xl font-bold bg-[#0505053f] rounded-md px-12 py-4 border-solid border-[1px] border-[#cccccc70] md:px-[50px] md:py-[18px] gap-3 hover:bg-[rgba(5,5,5,0.459)] hover:cursor-pointer"><Mail className="w-7 h-7"/>Contact Me</Link>
             </div>
             <div className="flex flex-row justify-center md:justify-start py-10 md:px-[250px] md:py-[70px] gap-7 items-center">

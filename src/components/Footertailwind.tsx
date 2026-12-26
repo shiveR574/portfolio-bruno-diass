@@ -7,9 +7,9 @@ import { Mail } from "lucide-react";
 
 export default function Footertailwind() {
     return (
-        <footer className="w-full flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-0 px-[5%] sm:px-[25px] py-4 sm:py-0 h-auto sm:h-[63px] bg-white/1">
+        <footer className="w-full flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-0 px-[5%] sm:px-[25px] py-4 sm:py-0 h-auto sm:h-[63px] bg-black/65">
             <div className="flex items-center flex-1">
-                <Image src={logo2} className="w-10 h-10 sm:w-13 sm:h-13" alt="Logo" />
+                <Image src="/BD2.png" width={100} height={100} className="w-30 h-15 object-cover" alt="Logo"></Image>
             </div>
             <div className="flex items-center justify-center flex-1 text-center order-3 sm:order-none">
                 <p className="text-lg font-medium font-mono sm:text-base">© 2026 Bruno Dias.</p>

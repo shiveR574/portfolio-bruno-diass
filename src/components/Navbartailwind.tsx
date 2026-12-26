@@ -18,8 +18,8 @@ export default function Navbartailwind() {
     const pathname = usePathname();
 
   return (
-    <nav className="flex flex-row justify-between items-center py-2 px-6 bg-white/1 border-b border-white/20">
-        <Image src={logo2} className="w-13 h-13" alt="Logo"></Image>
+    <nav className="flex flex-row justify-between items-center py-2 px-6 bg-black/65 border-b border-white/20">
+        <Image src="/BD2.png" width={100} height={100} className="w-30 h-15 object-cover" alt="Logo"></Image>
         <div className="flex flex-row gap-8 items-center text-lg font-medium font-mono text-white">
             {links.map(({href, label}) => { 
                 const isActive = pathname === href;
@@ -36,7 +36,7 @@ export default function Navbartailwind() {
             );
             })}
         </div>
-        <button className="flex flex-row items-center text-lg font-sans font-thin px-5 py-1.5 bg-[#0e0e0e94] text-white rounded-lg border border-white/50 hover:bg-[#181818b4] transition-colors duration-150 cursor-pointer"
+        <button className="flex flex-row items-center text-lg font-sans font-thin px-5 py-1.5 bg-white/3 text-white rounded-lg border border-white/50 hover:bg-[#181818b4] transition-colors duration-150 cursor-pointer"
             onClick={() => {
                 const link = document.createElement("a");
                 link.href = "/CVGBrunoDias.pdf";
