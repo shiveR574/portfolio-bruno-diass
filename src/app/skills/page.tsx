@@ -21,31 +21,31 @@ const abilities = [
     title: "Building Websites",
     description:
       "Developing fast, complete websites with React, Next.js and Tailwind CSS.",
-    image: "/webdesign.png",
+    image: "/buildingwebsites.png",
   },
   {
     title: "Responsive Design",
     description:
       "Making every page work and look good on phones, tablets and desktops.",
-    image: "/webdesign.png",
+    image: "/responsivedesign.png",
   },
   {
     title: "Working with APIs",
     description:
       "Fetching and handling data from external services using REST and fetch.",
-    image: "/webdesign.png",
+    image: "/workingapis.png",
   },
   {
     title: "Reusable Components",
     description:
       "Building small, reusable React components to keep code clean and easy to maintain.",
-    image: "/webdesign.png",
+    image: "/reusablecompos.png",
   },
   {
     title: "Type-Safe Code",
     description:
       "Using TypeScript to catch bugs early and write more reliable, readable code.",
-    image: "/webdesign.png",
+    image: "/typesafecode.png",
   },
 ];
 export default function Skills() {
@@ -126,7 +126,7 @@ export default function Skills() {
                       width={120}
                       height={120}
                       unoptimized
-                      className="w-30 h-30 object-contain"
+                      className="w-33 h-33 object-contain"
                     />
                     <h3 className="text-xl font-bold">{title}</h3>
                     <p className="text-md font-bold leading-relaxed text-white/80">{description}</p>

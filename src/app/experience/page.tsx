@@ -6,7 +6,7 @@ export default function Experience(){
     return (
         <>
             <Navbartailwind/>
-            <div className="flex w-full min-h-screen items-center justify-center bg-linear-to-b from-indigo-950 to-green-400 border-b border-white/30">
+            <div className="flex w-full min-h-screen items-center justify-center bg-linear-to-b from-indigo-950 to-indigo-900 border-b border-white/30">
         
             </div>
             <Footertailwind />
